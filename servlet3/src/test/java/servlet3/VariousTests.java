@@ -137,7 +137,7 @@ public class VariousTests {
             "949,false", "951,false", "953,true", "957,false", "959,false", "961,false", "963,false", "967,true",
             "769,true", "771,false", "773,true", "777,false", "779,false", "881,true", "883,true", "887,true",
             "889,false", "891,false", "893,false" })
-    public void primeNumbers(int n, boolean expectedResult) {
+    public void isPrimeNumber(int n, boolean expectedResult) {
         assertEquals(expectedResult, isPrimeNumber(n));
     }
 
